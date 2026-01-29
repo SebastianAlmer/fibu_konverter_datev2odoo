@@ -1,0 +1,11 @@
+﻿datev_column,odoo_import_header,notes
+Umsatz,Journal Items/Debit|Journal Items/Credit,Betrag wird je nach S/H auf Debit oder Credit geschrieben
+S/H,Journal Items/Debit|Journal Items/Credit,Steuert Soll/Haben (Debit/Credit)
+Kto,Journal Items/Account*,Konto je nach S/H
+Gegenkonto,Journal Items/Account*,Gegenkonto je nach S/H
+Belegdatum,Date,zusammen mit Belegfeld 1 als Datum
+Belegfeld 1,Date,zusammen mit Belegdatum als Datum
+Butext,Journal Items/Label,Buchungstext
+KOST1,Journal Items/Analytic Distribution,KST Mapping -> JSON Kostenverteilung
+Meta (Stapelinfo),Reference,aus DATEV-Metadaten (z. B. "Lohnbuchungen 12/2025")
+Journal (fix),Journal*,z. B. Payroll

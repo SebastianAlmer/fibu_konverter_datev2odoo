@@ -1,0 +1,11 @@
+#Gitignore halt
+
+#keine Daten Buchungsstapel
+DTVF*
+
+# Export/Import Daten
+Datev Export/
+Odoo import/
+
+#Private
+Private/

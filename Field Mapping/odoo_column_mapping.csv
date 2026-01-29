@@ -1,0 +1,10 @@
+﻿source_column,target_column,notes
+Umsatz,Buchungszeilen/Betrag,Betrag aus DATEV
+S/H,Buchungszeilen/Soll/Haben,Soll/Haben Kennzeichen
+Kto,Buchungszeilen/Konto,Sachkonto
+Gegenkonto,Buchungszeilen/Gegenkonto,Gegenkonto
+Belegdatum,Belegdatum,DATEV Belegdatum (ddmm)
+Belegfeld 1,Belegfeld 1,DATEV Belegfeld 1 (yyyymm)
+Belegfeld 2,Belegfeld 2,DATEV Belegfeld 2
+Butext,Buchungszeilen/Bezeichnung,Buchungstext
+KOST1,Buchungszeilen/Kostenverteilung,KST Mapping -> Analytic Distribution JSON
